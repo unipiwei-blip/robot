@@ -4,7 +4,7 @@
 
 ## 核心页面导航
 
-- [index](https://robot.baydea.com/): 共同体官网首页，概览成立时间、发起单位、成员规模与五大合作方向
+- [index](https://robot.baydea.com/): 共同体官网首页，概览成立时间、发起单位、成员规模与六大合作方向
 - [about](https://robot.baydea.com/about.html): 共同体简介、八大任务与发展历程
 - [governance](https://robot.baydea.com/governance.html): 组织架构与运行机制
 - [charter](https://robot.baydea.com/charter.html): 成立大会纪要与会议议程
