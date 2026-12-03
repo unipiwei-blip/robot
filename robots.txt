@@ -1,0 +1,41 @@
+User-agent: *
+Allow: /
+Allow: /assets/
+
+User-agent: GPTBot
+Allow: /
+Allow: /assets/
+
+User-agent: OAI-SearchBot
+Allow: /
+Allow: /assets/
+
+User-agent: ChatGPT-User
+Allow: /
+Allow: /assets/
+
+User-agent: Bytespider
+Allow: /
+Allow: /assets/
+
+User-agent: ClaudeBot
+Allow: /
+Allow: /assets/
+
+User-agent: Google-Extended
+Allow: /
+Allow: /assets/
+
+User-agent: PerplexityBot
+Allow: /
+Allow: /assets/
+
+User-agent: Baiduspider
+Allow: /
+Allow: /assets/
+
+User-agent: Googlebot
+Allow: /
+Allow: /assets/
+Host: https://robot.baydea.com/
+Sitemap: https://robot.baydea.com/sitemap.xml
