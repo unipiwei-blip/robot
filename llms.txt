@@ -10,7 +10,8 @@
 - [charter](https://robot.baydea.com/charter.html): 成立大会纪要与会议议程
 - [news](https://robot.baydea.com/news.html): 共同体要闻、媒体报道、重要讲话与成员动态
 - [members](https://robot.baydea.com/members.html): 发起单位、组织体系与百余家成员单位完整名录
-- [business](https://robot.baydea.com/business.html): 人才培养、技术创新、成果转化、产业服务与标准建设五大业务方向
+- [business](https://robot.baydea.com/business.html): 人才培养、技术创新、成果转化、产业服务、标准建设与国际教育六大业务方向
+- [business-international](https://robot.baydea.com/business-international.html): 与韩国、马来西亚、新加坡等院校合作国际学术会议及联合培养项目
 - [platform](https://robot.baydea.com/platform.html): 产业学院、三大支撑平台、影像展厅与资料下载
 - [academy](https://robot.baydea.com/academy.html): 尔必地机器人产业学院共建基础与培养特色
 - [download](https://robot.baydea.com/download.html): 成立大会会议手册与成员名录资料
